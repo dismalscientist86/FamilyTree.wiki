@@ -13,7 +13,7 @@ Generation 3 - Grandparents
 - Carolyn Van Eman (Carolyn-Van-Eman)
 
 Generation 4 - Great-Grandparents
-- [John W. Havicon] (John-W-Havicon)
+- [John W. Havicon](John-W-Havicon)
 - Virginia Loehr (Virginia-Loehr)
 - Bruce Van Eman (Bruce-Van-Eman)
 - Mildred Cuvelier (Mildred-Cuvelier)
