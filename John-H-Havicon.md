@@ -4,6 +4,7 @@
 - **Spouse**: [Eleanor Bishop](Eleanor-Bishop), [Jennie Roberts](Jennie-Roberts)
 - **Children**: [John W. Havicon](John-W-Havicon)
 - **Lived in**: [Swissvale, PA](Swissvale-PA), [Brentwood, PA](Brentwood-PA), [Pittsburgh, PA](Pittsburgh-PA)
+- **Occupation**: [Steelworker](Steelworker)
 
 1910 Census: John was 5 years old and lived with his father, Wilbert, his mother, who was listed with the name Blanche, and his 3 siblings: Catherine (age 8), Hazel (age 7), and Gladys (age 3). His father worked as a laborer in the steelworks. They rented their house at 7521 Melrose Street in Swissvale, Pennsylvania.
 
