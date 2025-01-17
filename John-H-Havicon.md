@@ -10,6 +10,8 @@
 
 1910 Census: John was 5 years old and lived with his father, Wilbert, his mother, who was listed with the name Blanche, and his 3 siblings: Catherine (age 8), Hazel (age 7), and Gladys (age 3). His father worked as a laborer in the steelworks. They rented their house at 7521 Melrose Street in Swissvale, Pennsylvania.
 
+![1920_Census_Havicon](https://github.com/user-attachments/assets/de415aa4-67fc-420c-927d-52f13aa718be)
+
 1920 Census: John was 15 years old and lived with his father, Wilbert Havicon, and his mother Emma, and 6 siblings, Katharine (age 19), Hazel (age 17), Gladys (age 13), Dorothy (age 5), George (age 3), and Winifred (age 1). His parents owned their home in Swissvale, Pennsylvania. His parents were both born in the US, but his paternal grandfather was born in Ireland. His father worked as a coal miner and his two older sisters worked as winders in the motor industry. 
 
 1935 Marriage Record: John married Eleanor Bishop on August 31, 1935, in Brooke, West Virginia. John lived in Pittsburgh, Pennsylvania and Eleanor lived in Wilkinsburg, Pennsylvania. She was 22 years old and he was 30. 
