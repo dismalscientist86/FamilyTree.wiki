@@ -10,6 +10,8 @@ The discrepancy between the marriage date and their son’s date of birth is bec
 
 1940 Draft Registration: Registered as John Henry Havicon (instead of John Herbert Havicon), but appears to be the same person as the 1940 Census record, given they are the same age (35), live in Brentwood, Pennsylvania, and work at the meter works. He worked specifically for Pittsburgh Equitable Meter Co. He had blue eyes and brown hair. He put his sister, Dorothy Valperga down as his contact, instead of his wife. 
 
+![1946_Divorce_Havicon](https://github.com/user-attachments/assets/a41d516c-6c46-4f05-97fa-2890e90d8776)
+
 1946 Divorce Decree: John and Eleanor divorced on July 17, 1946. The court found that the respondent has ``offered such indignities to the person of Eleanor E. Havicon, the injured and innocent spouse, as to render her condition intolerable and life burdensome''.
 
 1946 Marriage Certificate: John married Jennie M. Curran on October 11, 1946, only three months after his divorce with Eleanor. He was a plant superintendent and she was a production clerk. They lived in Wilkinsburg/Pittsburgh Pennsylvania, but married in Alexandria, Virginia.
