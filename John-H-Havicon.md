@@ -6,6 +6,8 @@
 - **Lived in**: [Swissvale, PA](Swissvale-PA), [Brentwood, PA](Brentwood-PA), [Pittsburgh, PA](Pittsburgh-PA)
 - **Occupation**: [Steelworker](Steelworker)
 
+![1910_Census_Havicon](https://github.com/user-attachments/assets/4814c637-98ce-40e0-967a-a20009437efb)
+
 1910 Census: John was 5 years old and lived with his father, Wilbert, his mother, who was listed with the name Blanche, and his 3 siblings: Catherine (age 8), Hazel (age 7), and Gladys (age 3). His father worked as a laborer in the steelworks. They rented their house at 7521 Melrose Street in Swissvale, Pennsylvania.
 
 1920 Census: John was 15 years old and lived with his father, Wilbert Havicon, and his mother Emma, and 6 siblings, Katharine (age 19), Hazel (age 17), Gladys (age 13), Dorothy (age 5), George (age 3), and Winifred (age 1). His parents owned their home in Swissvale, Pennsylvania. His parents were both born in the US, but his paternal grandfather was born in Ireland. His father worked as a coal miner and his two older sisters worked as winders in the motor industry. 
