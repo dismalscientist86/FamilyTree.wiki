@@ -5,27 +5,15 @@
 - **Lived in**: [Greene, IA](Greene-IA), [Butler, IA](Butler-IA), [Parkersburg, IA](Parkersburg-IA)
 Birth: Born on  in Greene, Iowa
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1900_Census_VanEman.png}
-    \caption{1900 Census - Van Eman Household}
-\end{figure}
+![1900_Census_VanEman](https://github.com/user-attachments/assets/5e288c42-611f-47b5-b8f1-b1343b36d415)
 
 1900 Census: Dale was 10 months old. His family lived in Coldwater Township in Greene, Iowa. His father, Elliot, was a barber. Both of his parents were literate, and they and their parents were all born in the United States. His father was 26 and his mother was 21. They had been married for 2 years. They rented their house.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1910_Census_VanEman.png}
-    \caption{1910 Census - Van Eman Household}
-\end{figure}
+![1910_Census_VanEman](https://github.com/user-attachments/assets/2a5426e5-830e-4780-b878-f9d3f6d7b51d)
 
 1910 Census: Dale was 10 years old. His sister, Leone was 7 years old. He was going to school, but his sister was not (or at least there was no answer for her). They lived in Greene, Iowa and his parents owned their home. His father was working as a barber in a barber shop.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1917_Draft_DaleVanEman.png}
-    \caption{1917 Draft Registration - Dale Van Eman}
-\end{figure}
+![1917_Draft_DaleVanEman](https://github.com/user-attachments/assets/33183228-d566-469e-995c-687c9ed2f71a)
 
 1917 Draft Registration Card: Dale was 19 years old and still lived in Greene, Iowa. He listed his occupation as Barber and Student and his father as his employer. He was medium height and medium build, with blue eyes and brown hair.
 
@@ -34,25 +22,20 @@ Birth: Born on  in Greene, Iowa
 The Student Army Training Corp (SATC) was a program created in 1918 to speed up the training of soldiers to go to war. Students would simultaneously take classes and train for the military. \footnote{\url{https://www.militarytrader.com/militaria-collectibles/the-satc-they-also-served}, 
 \url{https://renopenrose.getarchive.net/media/colleges-and-universities-drake-university-students-of-drake-university-des-9cadd6}} 
 
+![Drake University Students 1918](https://renopenrose.getarchive.net/media/colleges-and-universities-drake-university-students-of-drake-university-des-9cadd6)
+
 \begin{figure}
     \centering
     \includegraphics[width=0.5\linewidth]{images/Drake_University_1918.png}
     \caption{Drake University Students - July 24, 1918}
 \end{figure}
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/Drake_University_Matriculation.png}
-    \caption{Drake University Matriculation Card - Dale Van Eman}
-\end{figure}
+![1918_DrakeU_Matriculation_DaleVanEman](https://github.com/user-attachments/assets/fc7b558f-f10e-4f45-a74c-d6d1da1fbb02)
+
 
 1918 Drake University Matriculation Card: Dale Matriculated to Drake University on September 23, 1918, and then switched to the law school for the 1919-1920 school year. He was Methodist. He graduated on June 1, 1922 with a LL.B. (equivalent to a JD. The JD replaced the LL.B. in 1971 \footnote{\url{https://www.wsj.com/articles/BL-LB-4565}} )
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1920_Census_VanEman.png}
-    \caption{1920 Census - Van Eman Household}
-\end{figure}
+![1920_Census_VanEman](https://github.com/user-attachments/assets/3a7b5bf8-9b08-4b53-ab07-da45ea75856b)
 
 1920 Census: At age 20 Dale was enumerated in his parents’ house, despite living in Des Moines to attend Drake University (Census practice at the time was to count college students in their parents’ households). His 17 year old sister was also living at home with their parents. Their father continued to work as a barber, and listed himself as an employer, so presumably owned his own shop by then. They lived in Greene, Iowa on 309 Fourth Street, in an owned house with a mortgage.
 
@@ -120,11 +103,7 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 1940 Census: Dale, Thelma, Evelyn, and Bruce lived in Parkersburg, Iowa. They were in the same home in 1940 as they were in 1935, and it continued to be valued at \$7000. Dale continued to work as an attorney at law. Thelma was a housewife. The kids were 9 and 12 and were both attending school. 
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1942_Draft_DaleVanEman.png}
-    \caption{1942 Draft Registration - Dale Van Eman}
-\end{figure}
+![1942_Draft_DaleVanEman](https://github.com/user-attachments/assets/1f46c67b-ea2a-40f1-a4e6-5f9ca0cf2a4b)
 
 1942 Draft Registration: Dale listed himself as “employed by self”. He was 5’7”, 170 pounds, and had blue eyes and brown hair.
 
