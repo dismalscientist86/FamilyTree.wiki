@@ -3,29 +3,15 @@
 - **Spouse**: [Dale Van Eman](Dale-Van-Eman)
 - **Children**: [Evelyn Van Eman](Evelyn-Van-Eman), [Bruce Van Eman](Bruce-Van-Eman)
 - **Lived in**: Floyd, Iowa; Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Bruce Van Eman > Thelma Blake
 
-\large{\bfseries{Relationship: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Bruce Van Eman > Thelma Blake}}
-\vspace{5mm}
-
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1900_Census_Blake.png}
-    \caption{1900 Census - Blake Household}
-\end{figure}
+![1900 Census - Blake Household](https://github.com/user-attachments/assets/86e1cb56-7dc3-489d-b6fc-2ce71f0e6d4e)
 
 1900 Census: Her parents were both born in the United States. But her maternal grandparents were born in Norway and her paternal grandfather was born in England. She was born on a farm in Union Township, in Floyd Iowa. Her father was a farmer, and rented the farm. Her parents had only been married a year when she was born.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Blake_Family_1900s.png}
-    \caption{Blake Family around 1903}
-\end{figure}
+![Blake Family 1900s](https://github.com/user-attachments/assets/4e783583-fe3e-4f1f-a95e-0355a6678bed)
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1905_Iowa_Census_ThelmaBlake.png}
-    \caption{1905 Iowa Census - Thelma Blake}
-\end{figure}
+![1905 Iowa Census - Thelma Blake](https://github.com/user-attachments/assets/809788de-c470-4e00-b1ea-2133b59a4886)
 
 1905 Iowa Census: Thelma was 5 years old and lived in Lloyd, Iowa.
 
