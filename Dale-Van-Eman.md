@@ -107,6 +107,10 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 1942 Draft Registration: Dale listed himself as “employed by self”. He was 5’7”, 170 pounds, and had blue eyes and brown hair.
 
+![1944 Navy Muster Rolls](https://github.com/user-attachments/assets/00243533-deee-4f50-84e0-532d7b11bd3f)
+
+1944 Navy Muster Rolls: Dale was enlisted in the Navy on August 4, 1944 and served on the ship LST #133
+
 \begin{figure}
     \centering
     \includegraphics[width=0.5\linewidth]{images/1949_Anniversary_VanEman.png}
