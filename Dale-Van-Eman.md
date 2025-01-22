@@ -114,6 +114,9 @@ Dale was enlisted in the Navy on August 4, 1944 and serving aboard the ship LST 
 
 Dale and Thelma celebrated their wedding anniversary with a large gathering, including their married daughter, [Evelyn Leach](Evelyn-Van-Eman), and their future daughter-in-law, [Mildred Cuvelier](Mildred-Cuvelier), who managed the serving arrangements.
 
+![Dale Van Eman](https://github.com/user-attachments/assets/0294d9d8-2dad-4a45-b2ba-728f037a46fc)
+
+
 #### 1950 Census:
 ![1950 Census - Van Eman Household](https://github.com/user-attachments/assets/bc99c261-c0e8-4984-a119-8431fcf6acf0)
 
