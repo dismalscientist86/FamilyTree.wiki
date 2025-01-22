@@ -19,16 +19,9 @@ Birth: Born on  in Greene, Iowa
 
 1918 Iowa Military Discharge Records: Dale was discharged on December 10, 1918 from the SATC Drake University Unit of the Army. 
 
-The Student Army Training Corp (SATC) was a program created in 1918 to speed up the training of soldiers to go to war. Students would simultaneously take classes and train for the military. \footnote{\url{https://www.militarytrader.com/militaria-collectibles/the-satc-they-also-served}, 
-\url{https://renopenrose.getarchive.net/media/colleges-and-universities-drake-university-students-of-drake-university-des-9cadd6}} 
+The Student Army Training Corp (SATC) was a program created in 1918 to speed up the training of soldiers to go to war. Students would simultaneously take classes and train for the military. \footnote{\url{https://www.militarytrader.com/militaria-collectibles/the-satc-they-also-served}} 
 
-![Drake University Students 1918](https://renopenrose.getarchive.net/media/colleges-and-universities-drake-university-students-of-drake-university-des-9cadd6)
-
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Drake_University_1918.png}
-    \caption{Drake University Students - July 24, 1918}
-\end{figure}
+![Drake University Students 1918 - Source: https://renopenrose.getarchive.net/media/colleges-and-universities-drake-university-students-of-drake-university-des-9cadd6 ](https://github.com/user-attachments/assets/b633da14-0971-4293-90e8-57de8a753e73)
 
 ![1918_DrakeU_Matriculation_DaleVanEman](https://github.com/user-attachments/assets/fc7b558f-f10e-4f45-a74c-d6d1da1fbb02)
 
@@ -39,29 +32,20 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 1920 Census: At age 20 Dale was enumerated in his parents’ house, despite living in Des Moines to attend Drake University (Census practice at the time was to count college students in their parents’ households). His 17 year old sister was also living at home with their parents. Their father continued to work as a barber, and listed himself as an employer, so presumably owned his own shop by then. They lived in Greene, Iowa on 309 Fourth Street, in an owned house with a mortgage.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{1921_DrakeU_ModelSenate.png}
-    \caption{Drake University - Model Senate}
-\end{figure}
+![1921 Drake University Yearbook - Model Senate](https://github.com/user-attachments/assets/7d4fd65d-a524-49e7-80ea-cfc5122ba78f)
 
 1921 Drake University Yearbook: Dale was part of the Model Senate while in college and in Phi Alpha Delta (professional law fraternity)
 
+![1924 Marriage License - Dale Van Eman and Thelma Yolanda Blake](https://github.com/user-attachments/assets/be352c40-5816-4dd5-ab18-f18d8e7cd3b9)
+
+
 1924 Marriage License: Dale married Thelma Yolanda Blake on June 18, 1924. He was an attorney at law. They married ``1 mile north of Greene, Iowa''
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1925_Iowa_Census_VanEman.png}
-    \caption{1925 Iowa Census - Van Eman Household}
-\end{figure}
+![1925 Iowa Census - Van Eman Household](https://github.com/user-attachments/assets/a4588c5a-7544-4709-9a61-0265f33a873a)
 
 1925 Iowa Census: Dale and Thelma lived in Butler, Iowa in a house they rented for \$25 a month. They both had a 4 year college education. Their enumerator was sloppy. Lots of crossed-out corrections (years of education, value of home).
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Birth_EvelynVanEman.png}
-    \caption{Birth Certificate - Evelyn Jean Van Eman}
-\end{figure}
+![1927 Birth Certificate - Evelyn Jean Van Eman](https://github.com/user-attachments/assets/b427f75a-50fc-4edc-bde3-ed92eee652f4)
 
 1927 Birth Certificate: Their daughter, Evelyn Jean Van Eman, was born on December 9, 1927. Dale’s occupation is lawyer and Thelma’s occupation is housewife. They were living in Parkersburg, Iowa. 
 
