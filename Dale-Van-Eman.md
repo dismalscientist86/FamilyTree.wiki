@@ -2,7 +2,7 @@
 - **Died**: December 23, 1989
 - **Spouse**: [Thelma Blake](Thelma-Blake)
 - **Children**: [Evelyn Van Eman](Evelyn-Van-Eman), [Bruce Van Eman](Bruce-Van-Eman)
-- **Lived in**: [Greene, IA](Greene-IA), [Butler, IA](Butler-IA), [Parkersburg, IA](Parkersburg-IA)
+- **Lived in**: Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
 
 
 ![1900_Census_VanEman](https://github.com/user-attachments/assets/5e288c42-611f-47b5-b8f1-b1343b36d415)
@@ -88,13 +88,6 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 1950 Census: Dale, Thelma, and Bruce lived in Parkersburg, Iowa on Bethel Street. Dale was working as a lawyer in a private practice. Bruce was 19 and not working, presumably going to school. 
 
 ![Dale and Thelma Van Eman - 1950s](https://github.com/user-attachments/assets/cc479b4d-7327-480f-a520-240798f974f7)
-
-
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Dale_Thelma_Gravestone.png}
-    \caption{Dale \& Thelma Van Eman - Gravestone}
-\end{figure}
 
 ![Van Eman Families - Early 1960s](https://github.com/user-attachments/assets/876fe834-b449-4e32-b6a6-813060eb8ede)
 
