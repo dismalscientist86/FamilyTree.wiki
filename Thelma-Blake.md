@@ -5,7 +5,7 @@
 - **Lived in**: Floyd, Iowa; Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
 - **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Bruce Van Eman > Thelma Blake
 
-####1900 Census
+#### 1900 Census:
 ![1900 Census - Blake Household](https://github.com/user-attachments/assets/86e1cb56-7dc3-489d-b6fc-2ce71f0e6d4e)
 
 Her parents were both born in the United States. But her maternal grandparents were born in Norway and her paternal grandfather was born in England. She was born on a farm in Union Township, in Floyd Iowa. Her father was a farmer, and rented the farm. Her parents had only been married a year when she was born.
