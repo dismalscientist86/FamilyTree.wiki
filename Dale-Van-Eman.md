@@ -51,62 +51,73 @@ At age 20 Dale was enumerated in his parents’ house, despite living in Des Moi
 
 Dale was part of the Model Senate while in college and in Phi Alpha Delta (professional law fraternity)
 
-After graduating from Drake University in 1922, Dale did some post-graduate work at the University of Chicago. He was admitted to the bar in 1922 and returned to his hometown.
+After graduating from Drake University in 1922, Dale did some post-graduate work at the University of Chicago. He was admitted to the bar in 1922 and returned to Parkersburg, Iowa where he started to practice law with W.T. Evans in 1923.
 
+#### 1924 Marriage License
 ![1924 Marriage License - Dale Van Eman and Thelma Yolanda Blake](https://github.com/user-attachments/assets/be352c40-5816-4dd5-ab18-f18d8e7cd3b9)
 
-
-1924 Marriage License: Dale married Thelma Yolanda Blake on June 18, 1924. He was an attorney at law. They married ``1 mile north of Greene, Iowa''
+#### 1925 Iowa Census:
+Dale married Thelma Yolanda Blake on June 18, 1924. He was an attorney at law. They married ``1 mile north of Greene, Iowa''
 
 ![1925 Iowa Census - Van Eman Household](https://github.com/user-attachments/assets/a4588c5a-7544-4709-9a61-0265f33a873a)
 
-1925 Iowa Census: Dale and Thelma lived in Butler, Iowa in a house they rented for \$25 a month. They both had a 4 year college education. Their enumerator was sloppy. Lots of crossed-out corrections (years of education, value of home).
+Dale and Thelma lived in Butler, Iowa in a house they rented for \$25 a month. They both had a 4 year college education. Their enumerator was sloppy. Lots of crossed-out corrections (years of education, value of home).
 
 ### Family Life and Career (1927–1948)
 
+#### 1927 Birth Certificate: 
 ![1927 Birth Certificate - Evelyn Jean Van Eman](https://github.com/user-attachments/assets/b427f75a-50fc-4edc-bde3-ed92eee652f4)
 
-1927 Birth Certificate: Their daughter, Evelyn Jean Van Eman, was born on December 9, 1927. Dale’s occupation is lawyer and Thelma’s occupation is housewife. They were living in Parkersburg, Iowa. 
+Their daughter, Evelyn Jean Van Eman, was born on December 9, 1927. Dale’s occupation is lawyer and Thelma’s occupation is housewife. They were living in Parkersburg, Iowa. 
 
+In 1928 Dale started the Van Eman & Mulder Law Firm, which continued until its sale in 1964.
+
+#### 1930 Census:
 ![1930 Census - Van Eman Household](https://github.com/user-attachments/assets/9507fa2b-550e-426a-ae9c-f378c58834a6)
 
-1930 Census: Dale, Thelma and Evelyn lived in Parkersburg, Iowa. They now owned their home, which was valued at \$7000. They had a radio. Dale was a Lawyer at a general practice. He was listed a veteran of the World War, though from the discharge records, it seems that he was still in training when the war ended.
+Dale, Thelma and Evelyn lived in Parkersburg, Iowa. They now owned their home, which was valued at \$7000. They had a radio. Dale was a Lawyer at a general practice. He was listed a veteran of the World War, though from the discharge records, it seems that he was still in training when the war ended.
 
+#### 1931 Birth Certificate: 
 ![1931 Birth Certificate - Bruce Blake Van Eman](https://github.com/user-attachments/assets/5d3a078d-be7f-4187-ad64-20b802ab4cfe)
 
-1931 Birth Certificate: Their son, Bruce Blake Van Eman, was born on January 17, 1931 at 8:00 in the morning. Dale was still a lawyer and reported that he had been in that profession for 8 years. 
+Their son, Bruce Blake Van Eman, was born on January 17, 1931 at 8:00 in the morning. Dale was still a lawyer and reported that he had been in that profession for 8 years. 
 
 ![Van Eman Family Photo - late 1930s/early 1940s](https://github.com/user-attachments/assets/2482d5c5-6aa4-42df-bb4b-83b9209f08a3)
 
+#### 1937 Iowa Recorder: 
 ![May 5, 1937 Iowa Recorder](https://github.com/user-attachments/assets/4d31f8e0-f878-40d6-a51a-d7d13559c6ef)
 
-1937 Iowa Recorder: Dale and Thelma bought property from Henrietta Uhlenhopp in Parkersburg, Iowa.
+Dale and Thelma bought property from Henrietta Uhlenhopp in Parkersburg, Iowa.
 
+#### 1940 Census: 
 ![1940 Census - Van Eman Household](https://github.com/user-attachments/assets/909f2898-04c7-40f6-a15d-affd4f3eadd6)
 
-1940 Census: Dale, Thelma, Evelyn, and Bruce lived in Parkersburg, Iowa. They were in the same home in 1940 as they were in 1935, and it continued to be valued at \$7000. Dale continued to work as an attorney at law. Thelma was a housewife. The kids were 9 and 12 and were both attending school. 
+Dale, Thelma, Evelyn, and Bruce lived in Parkersburg, Iowa. They were in the same home in 1940 as they were in 1935, and it continued to be valued at \$7000. Dale continued to work as an attorney at law. Thelma was a housewife. The kids were 9 and 12 and were both attending school. 
 
+#### 1942 Draft Registration: 
 ![1942_Draft_DaleVanEman](https://github.com/user-attachments/assets/1f46c67b-ea2a-40f1-a4e6-5f9ca0cf2a4b)
 
-1942 Draft Registration: Dale listed himself as “employed by self”. He was 5’7”, 170 pounds, and had blue eyes and brown hair.
+Dale listed himself as “employed by self”. He was 5’7”, 170 pounds, and had blue eyes and brown hair.
 
+#### 1944 Navy Muster Rolls: 
 ![1944 Navy Muster Rolls](https://github.com/user-attachments/assets/00243533-deee-4f50-84e0-532d7b11bd3f)
 
 ![LST #133](https://www.navsource.org/archives/10/16/1016013301.jpg)
 
-1944 Navy Muster Rolls: Dale was enlisted in the Navy on August 4, 1944 and served on the ship LST #133
+Dale was enlisted in the Navy on August 4, 1944 and served on the ship LST #133
 
 ![Van Eman Family Photo - Late 1940s](https://github.com/user-attachments/assets/175a9351-7e4f-4cc1-8d16-ba36a9c9f4e9)
 
 ### Later Years (1949–1989)
-
+#### 25th Wedding Anniversary:
 ![1949 Anniversary Celebration - Dale and Thelma Van Eman](https://github.com/user-attachments/assets/d2a6e1ca-f339-4ef5-ac3e-d1373c297461)
 
 1949: Wedding Anniversary. Dale and Thelma had a large gathering that was covered in the local paper. Their married daughter, Evelyn Leach, attended. Their future daughter-in-law, Mildred Cuvelier, "had charge of the serving".
 
+#### 1950 Census:
 ![1950 Census - Van Eman Household](https://github.com/user-attachments/assets/bc99c261-c0e8-4984-a119-8431fcf6acf0)
 
-1950 Census: Dale, Thelma, and Bruce lived in Parkersburg, Iowa on Bethel Street. Dale was working as a lawyer in a private practice. Bruce was 19 and not working, presumably going to school. 
+ Dale, Thelma, and Bruce lived in Parkersburg, Iowa on Bethel Street. Dale was working as a lawyer in a private practice. Bruce was 19 and not working, presumably going to school. 
 
 ![Dale and Thelma Van Eman - 1950s](https://github.com/user-attachments/assets/cc479b4d-7327-480f-a520-240798f974f7)
 
