@@ -5,6 +5,17 @@
 - **Lived in**: Floyd, Iowa; Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
 - **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Bruce Van Eman > Thelma Blake
 
+```mermaid
+graph TD;
+    Thelma-->Bruce;
+    Bruce-->Carolyn;
+    Carolyn-->Danielle;
+    Danielle-->MiriamAmy["Miriam / Amy Sandler"];
+yaml
+Copy
+Edit
+
+
 ![1900 Census - Blake Household](https://github.com/user-attachments/assets/86e1cb56-7dc3-489d-b6fc-2ce71f0e6d4e)
 
 1900 Census: Her parents were both born in the United States. But her maternal grandparents were born in Norway and her paternal grandfather was born in England. She was born on a farm in Union Township, in Floyd Iowa. Her father was a farmer, and rented the farm. Her parents had only been married a year when she was born.
@@ -15,55 +26,27 @@
 
 1905 Iowa Census: Thelma was 5 years old and lived in Lloyd, Iowa.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1910_Census_Blake.png}
-    \caption{1910 Census - Blake Household}
-\end{figure}
+![Thelma Blake - Elementary School Photo](https://github.com/user-attachments/assets/1912257f-c089-49e0-bb5c-dedba364382f)
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{Thelma_Blake_1900s.png}
-    \caption{Thelma Blake - Elementary School Photo}
-\end{figure}
+![1910 Census - Blake Household](https://github.com/user-attachments/assets/04f04526-5aaa-4155-864f-ddef32308061)
 
 1910 Census: Thelma and her family were in Long Beach during the 1910 Census. She was 10 years old. Her father's occupation was listed as "own income", which is a generic category for someone who is earning money, but not in a specified occupation. I think they may have been in Long Beach on vacation, since they were back in Iowa by the 1915 state census. 
 
 Apparently, a lot of people from Iowa visited and moved to Long Beach - so many people moved between Iowa and Long Beach that Long Beach developed the nickname ``Iowa By the Sea''. \footnote{\url{https://lbpost.com/news/local-history/when-long-beach-truly-iowa-sea}}. 
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1910_Long_Beach.png}
-    \caption{Long Beach in 1910}
-\end{figure}
+![Long Beach in 1910](https://github.com/user-attachments/assets/eaa3ccba-0e71-4911-acd1-4c8f9886a28f)
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Blake_Family_Beach.png}
-    \caption{Blake Family at the Beach}
-\end{figure}
+![Blake Family at the Beach](https://github.com/user-attachments/assets/abb8645d-7590-4e20-9dfa-88af8eebdf39)
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1915_IowaCensus_ThelmaBlake.png}
-    \caption{1915 Iowa Census - Thelma Blake}
-\end{figure}
+![1915 Iowa Census - Thelma Blake](https://github.com/user-attachments/assets/b6baa4b0-c9d7-47e1-bf3b-6d749126d35d)
 
 1915 Iowa Census: Thelma was 15 years old and lived in Union township in Iowa. Her father was a farmer and made \$1800 a year. He had 2 years of high school education and no college. Their farm was worth \$14000. Her mother had 4 years of high school education and no college.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1915_Blake_Farm_Livestock.png}
-    \caption{Enter Caption}
-\end{figure}
+![1915 Blake Farm Livestock](https://github.com/user-attachments/assets/3f737279-0e99-479c-911e-f7c1263581fa)
 
 They had 4 calves, 1 steer 1 heifer, 6 cows kept for milk, 3 horses, 50 swine, and 150 fowls on their farm. 
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1916_Iowa_Recorder.png}
-    \caption{March 22, 1916 Iowa Recorder}
-\end{figure}
+![March 22, 1916 Iowa Recorder](https://github.com/user-attachments/assets/8e94cb12-1fef-4f68-b169-b177942d40d4)
 
 1916 Iowa Recorder: Thelma was in the school play ``New Men and Old Acres'' at the opera house. Her future husband Dale Van Eman was also in the play.
 
