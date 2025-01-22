@@ -13,6 +13,10 @@
 
 1910 Census: Dale was 10 years old. His sister, Leone was 7 years old. He was going to school, but his sister was not (or at least there was no answer for her). They lived in Greene, Iowa and his parents owned their home. His father was working as a barber in a barber shop.
 
+![March 22, 1916 Iowa Recorder](https://github.com/user-attachments/assets/8e94cb12-1fef-4f68-b169-b177942d40d4)
+
+1916 Iowa Recorder: Dale was in the school play ``New Men and Old Acres'' at the opera house. His future wife Thelma Blake was also in the play.
+
 ![1917_Draft_DaleVanEman](https://github.com/user-attachments/assets/33183228-d566-469e-995c-687c9ed2f71a)
 
 1917 Draft Registration Card: Dale was 19 years old and still lived in Greene, Iowa. He listed his occupation as Barber and Student and his father as his employer. He was medium height and medium build, with blue eyes and brown hair.
