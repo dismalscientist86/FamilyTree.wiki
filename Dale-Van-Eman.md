@@ -3,7 +3,7 @@
 - **Spouse**: [Thelma Blake](Thelma-Blake)
 - **Children**: [Evelyn Van Eman](Evelyn-Van-Eman), [Bruce Van Eman](Bruce-Van-Eman)
 - **Lived in**: [Greene, IA](Greene-IA), [Butler, IA](Butler-IA), [Parkersburg, IA](Parkersburg-IA)
-Birth: Born on  in Greene, Iowa
+
 
 ![1900_Census_VanEman](https://github.com/user-attachments/assets/5e288c42-611f-47b5-b8f1-b1343b36d415)
 
@@ -49,41 +49,21 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 1927 Birth Certificate: Their daughter, Evelyn Jean Van Eman, was born on December 9, 1927. Dale’s occupation is lawyer and Thelma’s occupation is housewife. They were living in Parkersburg, Iowa. 
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1930_Census_VanEman.png}
-    \caption{1930 Census - Van Eman Household}
-\end{figure}
+![1930 Census - Van Eman Household](https://github.com/user-attachments/assets/9507fa2b-550e-426a-ae9c-f378c58834a6)
 
 1930 Census: Dale, Thelma and Evelyn lived in Parkersburg, Iowa. They now owned their home, which was valued at \$7000. They had a radio. Dale was a Lawyer at a general practice. He was listed a veteran of the World War, though from the discharge records, it seems that he was still in training when the war ended.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Birth_BruceVanEman.png}
-    \caption{Birth Certificate - Bruce Blake Van Eman}
-\end{figure}
+![1931 Birth Certificate - Bruce Blake Van Eman](https://github.com/user-attachments/assets/5d3a078d-be7f-4187-ad64-20b802ab4cfe)
 
 1931 Birth Certificate: Their son, Bruce Blake Van Eman, was born on January 17, 1931 at 8:00 in the morning. Dale was still a lawyer and reported that he had been in that profession for 8 years. 
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1940s_VanEman_Photo.png}
-    \caption{Van Eman Family Photo - late 1930s/early 1940s}
-\end{figure}
+![Van Eman Family Photo - late 1930s/early 1940s](https://github.com/user-attachments/assets/2482d5c5-6aa4-42df-bb4b-83b9209f08a3)
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1937_Iowa_Recorder.png}
-    \caption{May 5, 1937 Iowa Recorder}
-\end{figure}
+![May 5, 1937 Iowa Recorder](https://github.com/user-attachments/assets/4d31f8e0-f878-40d6-a51a-d7d13559c6ef)
 
 1937 Iowa Recorder: Dale and Thelma bought property from Henrietta Uhlenhopp in Parkersburg, Iowa.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1940_Census_VanEman.png}
-    \caption{1940 Census - Van Eman Household}
-\end{figure}
+![1940 Census - Van Eman Household](https://github.com/user-attachments/assets/909f2898-04c7-40f6-a15d-affd4f3eadd6)
 
 1940 Census: Dale, Thelma, Evelyn, and Bruce lived in Parkersburg, Iowa. They were in the same home in 1940 as they were in 1935, and it continued to be valued at \$7000. Dale continued to work as an attorney at law. Thelma was a housewife. The kids were 9 and 12 and were both attending school. 
 
@@ -97,27 +77,18 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 1944 Navy Muster Rolls: Dale was enlisted in the Navy on August 4, 1944 and served on the ship LST #133
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1949_Anniversary_VanEman.png}
-    \caption{1949 Anniversary Celebration - Dale and Thelma Van Eman}
-\end{figure}
+![Van Eman Family Photo - Late 1940s](https://github.com/user-attachments/assets/175a9351-7e4f-4cc1-8d16-ba36a9c9f4e9)
+
+![1949 Anniversary Celebration - Dale and Thelma Van Eman](https://github.com/user-attachments/assets/d2a6e1ca-f339-4ef5-ac3e-d1373c297461)
 
 1949: Wedding Anniversary. Dale and Thelma had a large gathering that was covered in the local paper. Their married daughter, Evelyn Leach, attended. Their future daughter-in-law, Mildred Cuvelier, "had charge of the serving".
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1945_Photo_VanEman.png}
-    \caption{Van Eman Family Photo - Late 1940s}
-\end{figure}
-
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1950_Census_VanEman.png}
-    \caption{1950 Census - Van Eman Household}
-\end{figure}
+![1950 Census - Van Eman Household](https://github.com/user-attachments/assets/bc99c261-c0e8-4984-a119-8431fcf6acf0)
 
 1950 Census: Dale, Thelma, and Bruce lived in Parkersburg, Iowa on Bethel Street. Dale was working as a lawyer in a private practice. Bruce was 19 and not working, presumably going to school. 
+
+![Dale and Thelma Van Eman - 1950s](https://github.com/user-attachments/assets/cc479b4d-7327-480f-a520-240798f974f7)
+
 
 \begin{figure}
     \centering
@@ -125,22 +96,11 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
     \caption{Dale \& Thelma Van Eman - Gravestone}
 \end{figure}
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Photo_DaleThelma_1950s.png}
-    \caption{Dale and Thelma Van Eman}
-\end{figure}
+![Van Eman Families - Early 1960s](https://github.com/user-attachments/assets/876fe834-b449-4e32-b6a6-813060eb8ede)
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/VanEman_Family_1960s.png}
-    \caption{Van Eman Families - Early 1960s}
-\end{figure}
+![Dale & Thelma Van Eman Gravestone](https://github.com/user-attachments/assets/82e451dc-6688-4de9-87f6-56e0a4ed2c1e)
 
 Find a Grave Index: Thelma died in 1964 at the age of 64 and Dale died on December 23, 1989 at age 90. They are buried at Oak Hill Cemetery in Parkersburg, Iowa with a joint gravestone.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1989_Funeral_DaleVanEman.png}
-    \caption{Funeral Program - Dale Van Eman}
-\end{figure}
+![1989 Funeral - Dale Van Eman](https://github.com/user-attachments/assets/c468b077-6560-4577-99d2-fc0fbc70e100)
+
