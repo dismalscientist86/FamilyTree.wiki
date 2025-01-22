@@ -87,7 +87,7 @@ Their son, [Bruce Blake Van Eman](Bruce-Van-Eman), was born on January 17, 1931 
 #### 1937 Iowa Recorder: 
 ![May 5, 1937 Iowa Recorder](https://github.com/user-attachments/assets/4d31f8e0-f878-40d6-a51a-d7d13559c6ef)
 
-Dale and (Thelma)[Thelma-Blake] bought property from Henrietta Uhlenhopp in Parkersburg, Iowa.
+Dale and [Thelma](Thelma-Blake) bought property from Henrietta Uhlenhopp in Parkersburg, Iowa.
 
 #### 1940 Census: 
 ![1940 Census - Van Eman Household](https://github.com/user-attachments/assets/909f2898-04c7-40f6-a15d-affd4f3eadd6)
@@ -112,7 +112,7 @@ Dale was enlisted in the Navy on August 4, 1944 and serving aboard the ship LST 
 #### 25th Wedding Anniversary:
 ![1949 Anniversary Celebration - Dale and Thelma Van Eman](https://github.com/user-attachments/assets/d2a6e1ca-f339-4ef5-ac3e-d1373c297461)
 
-Dale and Thelma celebrated their wedding anniversary with a large gathering, including their married daughter, [Evelyn Leach](Evelyn-Van-Eman), and their future daughter-in-law, (Mildred Cuvelier)[Mildred-Cuvelier], who managed the serving arrangements.
+Dale and Thelma celebrated their wedding anniversary with a large gathering, including their married daughter, [Evelyn Leach](Evelyn-Van-Eman), and their future daughter-in-law, [Mildred Cuvelier](Mildred-Cuvelier), who managed the serving arrangements.
 
 #### 1950 Census:
 ![1950 Census - Van Eman Household](https://github.com/user-attachments/assets/bc99c261-c0e8-4984-a119-8431fcf6acf0)
