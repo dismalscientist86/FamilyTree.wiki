@@ -109,6 +109,8 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 ![1944 Navy Muster Rolls](https://github.com/user-attachments/assets/00243533-deee-4f50-84e0-532d7b11bd3f)
 
+![LST #133](https://www.navsource.org/archives/10/16/1016013301.jpg)
+
 1944 Navy Muster Rolls: Dale was enlisted in the Navy on August 4, 1944 and served on the ship LST #133
 
 \begin{figure}
