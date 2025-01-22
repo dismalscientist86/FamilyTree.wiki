@@ -3,23 +3,31 @@
 - **Spouse**: [Thelma Blake](Thelma-Blake)
 - **Children**: [Evelyn Van Eman](Evelyn-Van-Eman), [Bruce Van Eman](Bruce-Van-Eman)
 - **Lived in**: Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Bruce Van Eman > Dale Van Eman
 
+### Early Life (1899–1916)
 
+#### 1900 Census:
 ![1900_Census_VanEman](https://github.com/user-attachments/assets/5e288c42-611f-47b5-b8f1-b1343b36d415)
 
-1900 Census: Dale was 10 months old. His family lived in Coldwater Township in Greene, Iowa. His father, Elliot, was a barber. Both of his parents were literate, and they and their parents were all born in the United States. His father was 26 and his mother was 21. They had been married for 2 years. They rented their house.
+Dale was 10 months old. His family lived in Coldwater Township in Greene, Iowa. His father, Elliot, was a barber. Both of his parents were literate, and they and their parents were all born in the United States. His father was 26 and his mother was 21. They had been married for 2 years. They rented their house.
 
+#### 1910 Census:
 ![1910_Census_VanEman](https://github.com/user-attachments/assets/2a5426e5-830e-4780-b878-f9d3f6d7b51d)
 
-1910 Census: Dale was 10 years old. His sister, Leone was 7 years old. He was going to school, but his sister was not (or at least there was no answer for her). They lived in Greene, Iowa and his parents owned their home. His father was working as a barber in a barber shop.
+Dale was 10 years old. His sister, Leone was 7 years old. He was going to school, but his sister was not (or at least there was no answer for her). They lived in Greene, Iowa and his parents owned their home. His father was working as a barber in a barber shop.
 
+#### 1916 Iowa Recorder
 ![March 22, 1916 Iowa Recorder](https://github.com/user-attachments/assets/8e94cb12-1fef-4f68-b169-b177942d40d4)
 
-1916 Iowa Recorder: Dale was in the school play ``New Men and Old Acres'' at the opera house. His future wife Thelma Blake was also in the play.
+Dale was in the school play *New Men and Old Acres* at the opera house. His future wife Thelma Blake was also in the play.
 
+### Early Career and Marriage (1917–1930)
+
+#### 1917 Draft Registration Card:
 ![1917_Draft_DaleVanEman](https://github.com/user-attachments/assets/33183228-d566-469e-995c-687c9ed2f71a)
 
-1917 Draft Registration Card: Dale was 19 years old and still lived in Greene, Iowa. He listed his occupation as Barber and Student and his father as his employer. He was medium height and medium build, with blue eyes and brown hair.
+Dale was 19 years old and still lived in Greene, Iowa. He listed his occupation as Barber and Student and his father as his employer. He was medium height and medium build, with blue eyes and brown hair.
 
 1918 Iowa Military Discharge Records: Dale was discharged on December 10, 1918 from the SATC Drake University Unit of the Army. 
 
@@ -27,18 +35,21 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 ![Drake University Students 1918 - Source: https://renopenrose.getarchive.net/media/colleges-and-universities-drake-university-students-of-drake-university-des-9cadd6 ](https://github.com/user-attachments/assets/b633da14-0971-4293-90e8-57de8a753e73)
 
+#### 1918 Drake University Matriculation Card:
 ![1918_DrakeU_Matriculation_DaleVanEman](https://github.com/user-attachments/assets/fc7b558f-f10e-4f45-a74c-d6d1da1fbb02)
 
 
-1918 Drake University Matriculation Card: Dale Matriculated to Drake University on September 23, 1918, and then switched to the law school for the 1919-1920 school year. He was Methodist. He graduated on June 1, 1922 with a LL.B. (equivalent to a JD. The JD replaced the LL.B. in 1971 \footnote{\url{https://www.wsj.com/articles/BL-LB-4565}} )
+Dale Matriculated to Drake University on September 23, 1918, and then switched to the law school for the 1919-1920 school year. He was Methodist. He graduated on June 1, 1922 with a LL.B. (equivalent to a JD. The JD replaced the LL.B. in 1971 \footnote{\url{https://www.wsj.com/articles/BL-LB-4565}} )
 
+#### 1920 Census: 
 ![1920_Census_VanEman](https://github.com/user-attachments/assets/3a7b5bf8-9b08-4b53-ab07-da45ea75856b)
 
-1920 Census: At age 20 Dale was enumerated in his parents’ house, despite living in Des Moines to attend Drake University (Census practice at the time was to count college students in their parents’ households). His 17 year old sister was also living at home with their parents. Their father continued to work as a barber, and listed himself as an employer, so presumably owned his own shop by then. They lived in Greene, Iowa on 309 Fourth Street, in an owned house with a mortgage.
+At age 20 Dale was enumerated in his parents’ house, despite living in Des Moines to attend Drake University (Census practice at the time was to count college students in their parents’ households). His 17 year old sister was also living at home with their parents. Their father continued to work as a barber, and listed himself as an employer, so presumably owned his own shop by then. They lived in Greene, Iowa on 309 Fourth Street, in an owned house with a mortgage.
 
+#### 1921 Drake University Yearbook:
 ![1921 Drake University Yearbook - Model Senate](https://github.com/user-attachments/assets/7d4fd65d-a524-49e7-80ea-cfc5122ba78f)
 
-1921 Drake University Yearbook: Dale was part of the Model Senate while in college and in Phi Alpha Delta (professional law fraternity)
+Dale was part of the Model Senate while in college and in Phi Alpha Delta (professional law fraternity)
 
 ![1924 Marriage License - Dale Van Eman and Thelma Yolanda Blake](https://github.com/user-attachments/assets/be352c40-5816-4dd5-ab18-f18d8e7cd3b9)
 
@@ -48,6 +59,8 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 ![1925 Iowa Census - Van Eman Household](https://github.com/user-attachments/assets/a4588c5a-7544-4709-9a61-0265f33a873a)
 
 1925 Iowa Census: Dale and Thelma lived in Butler, Iowa in a house they rented for \$25 a month. They both had a 4 year college education. Their enumerator was sloppy. Lots of crossed-out corrections (years of education, value of home).
+
+### Family Life and Career (1927–1948)
 
 ![1927 Birth Certificate - Evelyn Jean Van Eman](https://github.com/user-attachments/assets/b427f75a-50fc-4edc-bde3-ed92eee652f4)
 
@@ -83,6 +96,8 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 
 ![Van Eman Family Photo - Late 1940s](https://github.com/user-attachments/assets/175a9351-7e4f-4cc1-8d16-ba36a9c9f4e9)
 
+### Later Years (1949–1989)
+
 ![1949 Anniversary Celebration - Dale and Thelma Van Eman](https://github.com/user-attachments/assets/d2a6e1ca-f339-4ef5-ac3e-d1373c297461)
 
 1949: Wedding Anniversary. Dale and Thelma had a large gathering that was covered in the local paper. Their married daughter, Evelyn Leach, attended. Their future daughter-in-law, Mildred Cuvelier, "had charge of the serving".
@@ -92,6 +107,7 @@ The Student Army Training Corp (SATC) was a program created in 1918 to speed up 
 1950 Census: Dale, Thelma, and Bruce lived in Parkersburg, Iowa on Bethel Street. Dale was working as a lawyer in a private practice. Bruce was 19 and not working, presumably going to school. 
 
 ![Dale and Thelma Van Eman - 1950s](https://github.com/user-attachments/assets/cc479b4d-7327-480f-a520-240798f974f7)
+
 
 ![Van Eman Families - Early 1960s](https://github.com/user-attachments/assets/876fe834-b449-4e32-b6a6-813060eb8ede)
 
