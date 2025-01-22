@@ -1,5 +1,6 @@
 - **Born**: July 31, 1899
 - **Died**: December 23, 1989
+- **Parents**:[Elliot Van Eman](Elliot-Van-Eman), Susie Rupert(Susie-Rupert)
 - **Spouse**: [Thelma Blake](Thelma-Blake)
 - **Children**: [Evelyn Van Eman](Evelyn-Van-Eman), [Bruce Van Eman](Bruce-Van-Eman)
 - **Lived in**: Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
@@ -10,28 +11,27 @@
 #### 1900 Census:
 ![1900_Census_VanEman](https://github.com/user-attachments/assets/5e288c42-611f-47b5-b8f1-b1343b36d415)
 
-Dale was 10 months old. His family lived in Coldwater Township in Greene, Iowa. His father, Elliot, was a barber. Both of his parents were literate, and they and their parents were all born in the United States. His father was 26 and his mother was 21. They had been married for 2 years. They rented their house.
+Dale was 10 months old and lived with his parents, [Elliot](Elliot-Van-Eman) and Susie(Susie-Rupert) in Coldwater Township in Greene, Iowa where they rented their home. Elliot was employed as a barber. Both of his parents were literate, and they and their parents were all born in the United States. His father was 26 and his mother was 21. They had been married for 2 years. 
 
 #### 1910 Census:
 ![1910_Census_VanEman](https://github.com/user-attachments/assets/2a5426e5-830e-4780-b878-f9d3f6d7b51d)
 
-Dale was 10 years old. His sister, Leone was 7 years old. He was going to school, but his sister was not (or at least there was no answer for her). They lived in Greene, Iowa and his parents owned their home. His father was working as a barber in a barber shop.
+At age 10 Dale was living with his parents, [Elliot](Elliot-Van-Eman) and Susie[Susie-Rupert] and his 7 year old sister [Leone](Leone-Van-Eman). He was attending to school, but his sister was not (or at least there was no answer for her). His family lived in Greene, Iowa and his parents owned their home. His father continued working as a barber in a barber shop.
 
 #### 1916 Iowa Recorder
 ![March 22, 1916 Iowa Recorder](https://github.com/user-attachments/assets/8e94cb12-1fef-4f68-b169-b177942d40d4)
 
-Dale was in the school play *New Men and Old Acres* at the opera house. His future wife Thelma Blake was also in the play.
+Dale was in the school play *New Men and Old Acres* at the local opera house in Greene, Iowa, alongside his future wife [Thelma Blake](Thelma-Blake).
 
 ### Early Career and Marriage (1917–1930)
 
 #### 1917 Draft Registration Card:
 ![1917_Draft_DaleVanEman](https://github.com/user-attachments/assets/33183228-d566-469e-995c-687c9ed2f71a)
 
-Dale was 19 years old and still lived in Greene, Iowa. He listed his occupation as Barber and Student and his father as his employer. He was medium height and medium build, with blue eyes and brown hair.
+At age 19 Dale registered for the draft. He listed his occupation as "Barber and Student" and his father as his employer, in Greene, Iowa. He was medium height and medium build, with blue eyes and brown hair.
 
-1918 Iowa Military Discharge Records: Dale was discharged on December 10, 1918 from the SATC Drake University Unit of the Army. 
-
-The Student Army Training Corp (SATC) was a program created in 1918 to speed up the training of soldiers to go to war. Students would simultaneously take classes and train for the military. \footnote{\url{https://www.militarytrader.com/militaria-collectibles/the-satc-they-also-served}} 
+#### 1918 Military Service
+Dale enlisted in the [Student Army Training Corps](https://www.militarytrader.com/militaria-collectibles/the-satc-they-also-served) at Drake University. The Student Army Training Corp (SATC) was a program created in 1918 to speed up the training of soldiers to go to war. Students would simultaneously take classes and train for the military. He was discharged on December 10, 1918.
 
 ![Drake University Students 1918 - Source: https://renopenrose.getarchive.net/media/colleges-and-universities-drake-university-students-of-drake-university-des-9cadd6 ](https://github.com/user-attachments/assets/b633da14-0971-4293-90e8-57de8a753e73)
 
