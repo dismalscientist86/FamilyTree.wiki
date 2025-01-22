@@ -1,6 +1,6 @@
 - **Born**: July 31, 1899
 - **Died**: December 23, 1989
-- **Parents**:[Elliot Van Eman](Elliot-Van-Eman), Susie Rupert(Susie-Rupert)
+- **Parents**:[Elliot Van Eman](Elliot-Van-Eman), [Susie Rupert](Susie-Rupert)
 - **Spouse**: [Thelma Blake](Thelma-Blake)
 - **Children**: [Evelyn Van Eman](Evelyn-Van-Eman), [Bruce Van Eman](Bruce-Van-Eman)
 - **Lived in**: Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
@@ -11,12 +11,12 @@
 #### 1900 Census:
 ![1900_Census_VanEman](https://github.com/user-attachments/assets/5e288c42-611f-47b5-b8f1-b1343b36d415)
 
-Dale was 10 months old and lived with his parents, [Elliot](Elliot-Van-Eman) and Susie(Susie-Rupert) in Coldwater Township in Greene, Iowa where they rented their home. Elliot was employed as a barber. Both of his parents were literate, and they and their parents were all born in the United States. His father was 26 and his mother was 21. They had been married for 2 years. 
+Dale was 10 months old and lived with his parents, [Elliot](Elliot-Van-Eman) and [Susie](Susie-Rupert) in Coldwater Township in Greene, Iowa where they rented their home. Elliot was employed as a barber. Both of his parents were literate, and they and their parents were all born in the United States. His father was 26 and his mother was 21. They had been married for 2 years. 
 
 #### 1910 Census:
 ![1910_Census_VanEman](https://github.com/user-attachments/assets/2a5426e5-830e-4780-b878-f9d3f6d7b51d)
 
-At age 10 Dale was living with his parents, [Elliot](Elliot-Van-Eman) and Susie[Susie-Rupert] and his 7 year old sister [Leone](Leone-Van-Eman). He was attending to school, but his sister was not (or at least there was no answer for her). His family lived in Greene, Iowa and his parents owned their home. His father continued working as a barber in a barber shop.
+At age 10 Dale was living with his parents, [Elliot](Elliot-Van-Eman) and [Susie](Susie-Rupert) and his 7 year old sister [Leone](Leone-Van-Eman). He was attending to school, but his sister was not (or at least there was no answer for her). His family lived in Greene, Iowa and his parents owned their home. His father continued working as a barber in a barber shop.
 
 #### 1916 Iowa Recorder
 ![March 22, 1916 Iowa Recorder](https://github.com/user-attachments/assets/8e94cb12-1fef-4f68-b169-b177942d40d4)
@@ -50,6 +50,8 @@ At age 20 Dale was enumerated in his parents’ house, despite living in Des Moi
 ![1921 Drake University Yearbook - Model Senate](https://github.com/user-attachments/assets/7d4fd65d-a524-49e7-80ea-cfc5122ba78f)
 
 Dale was part of the Model Senate while in college and in Phi Alpha Delta (professional law fraternity)
+
+After graduating from Drake University in 1922, Dale did some post-graduate work at the University of Chicago. He was admitted to the bar in 1922 and returned to his hometown.
 
 ![1924 Marriage License - Dale Van Eman and Thelma Yolanda Blake](https://github.com/user-attachments/assets/be352c40-5816-4dd5-ab18-f18d8e7cd3b9)
 
