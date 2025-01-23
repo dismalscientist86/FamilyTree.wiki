@@ -36,49 +36,26 @@ Apparently, a lot of people from Iowa visited and moved to Long Beach - so many 
 
 They had 4 calves, 1 steer 1 heifer, 6 cows kept for milk, 3 horses, 50 swine, and 150 fowls on their farm. 
 
+![Blake Family - Around 1915](https://github.com/user-attachments/assets/0c5150e6-c64f-42e5-ac4c-f27505871474)
+
+![Teenage Thelma Blake holding a cat](https://github.com/user-attachments/assets/3729aea9-447e-4b98-a218-9d3b708283a9)
+
+
 ![March 22, 1916 Iowa Recorder](https://github.com/user-attachments/assets/8e94cb12-1fef-4f68-b169-b177942d40d4)
 
-1916 Iowa Recorder: Thelma was in the school play ``New Men and Old Acres'' at the opera house. Her future husband Dale Van Eman was also in the play.
+1916 Iowa Recorder: Thelma was in the school play *New Men and Old Acres* at the opera house. Her future husband Dale Van Eman was also in the play.
 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/1920_Census_Blake.png}
-    \caption{1920 Census - Blake Household}
-\end{figure}
-
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Blake_Family_1910s.png}
-    \caption{Blake Family around 1915}
-\end{figure}
-
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/Thelma_Blake_cat.png}
-    \caption{Teenaged Thelma Blake holding a cat}
-\end{figure}
+![1920 Census Blake Household](https://github.com/user-attachments/assets/c72c421f-804d-45c5-bbf2-5b1d1fa50945)
 
 1920 Census: Her father worked as a farmer. Thelma was 19 and in school, still living in her parent’s household. They were still on a farm in Union Township, but now her father owned the farm. 
 
 1922 University of Iowa State Yearbook: Thelma was a junior and part of Edda Society, a literary club.  
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{images/ThelmaBlake_1922_UIYearbook.png}
-    \caption{Thelma Blake in University of Iowa Yearbook 1922}
-\end{figure}
+![Thelma Blake in University of Iowa Yearbook 1922](https://github.com/user-attachments/assets/1315981a-660d-4e53-92eb-feda3730cfe6)
 
 1924 University of Iowa State Yearbook: Member of Phi Beta Kappa 
-\begin{figure}
-    \centering
-    \includegraphics[width=1\linewidth]{ThelmaBlake_1924UI_Yearbook.png}
-    \caption{Phi Beta Kappa Members in 1924 University of Iowa Yearbook}
-\end{figure}
+![Phi Beta Kappa Members in 1924 University of Iowa Yearbook](https://github.com/user-attachments/assets/bc4c5eac-8efe-4e61-bb82-cc69b14789a1)
 
-\begin{figure}
-    \centering
-    \includegraphics[width=0.5\linewidth]{images/1923_Iowa_Recorder.png}
-    \caption{April 4, 1923 Iowa Recorder}
-\end{figure}
+![April 4, 1923 Iowa Recorder](https://github.com/user-attachments/assets/e48711d1-32e6-4029-9d42-51a5f4aeb9b4)
 
 1923 Iowa Recorder: Thelma worked as a teacher in Northwood, and returned to Greene for an Easter visit.
 
