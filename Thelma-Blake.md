@@ -5,22 +5,25 @@
 - **Lived in**: Floyd, Iowa; Greene, Iowa; Butler, Iowa; Parkersburg, Iowa
 - **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Bruce Van Eman > Thelma Blake
 
-#### 1900 Census:
+### Early Life (1900-1919)
+#### 1900 Census
 ![1900 Census - Blake Household](https://github.com/user-attachments/assets/86e1cb56-7dc3-489d-b6fc-2ce71f0e6d4e)
 
-Her parents were both born in the United States. But her maternal grandparents were born in Norway and her paternal grandfather was born in England. She was born on a farm in Union Township, in Floyd Iowa. Her father was a farmer, and rented the farm. Her parents had only been married a year when she was born.
+Her parents, [George](George-Blake) and [Julia](Julia-Seim) were both born in the United States. But her maternal grandparents were born in Norway and her paternal grandfather was born in England. She was born on a farm in Union Township, in Floyd Iowa. Her father was a farmer, and rented the farm. Her parents had only been married a year when she was born.
 
 ![Blake Family 1900s](https://github.com/user-attachments/assets/4e783583-fe3e-4f1f-a95e-0355a6678bed)
 
+#### 1905 Iowa Census
 ![1905 Iowa Census - Thelma Blake](https://github.com/user-attachments/assets/809788de-c470-4e00-b1ea-2133b59a4886)
 
-1905 Iowa Census: Thelma was 5 years old and lived in Lloyd, Iowa.
+Thelma was 5 years old and lived in Lloyd, Iowa.
 
 ![Thelma Blake - Elementary School Photo](https://github.com/user-attachments/assets/1912257f-c089-49e0-bb5c-dedba364382f)
 
+### 1910 Census
 ![1910 Census - Blake Household](https://github.com/user-attachments/assets/04f04526-5aaa-4155-864f-ddef32308061)
 
-1910 Census: Thelma and her family were in Long Beach during the 1910 Census. She was 10 years old. Her father's occupation was listed as "own income", which is a generic category for someone who is earning money, but not in a specified occupation. I think they may have been in Long Beach on vacation, since they were back in Iowa by the 1915 state census. 
+Thelma and her family were in Long Beach during the 1910 Census. She was 10 years old. Her father's occupation was listed as "own income", which is a generic category for someone who is earning money, but not in a specified occupation. I think they may have been in Long Beach on vacation, since they were back in Iowa by the 1915 state census. 
 
 Apparently, a lot of people from Iowa visited and moved to Long Beach - so many people moved between Iowa and Long Beach that Long Beach developed the nickname ``Iowa By the Sea''. \footnote{\url{https://lbpost.com/news/local-history/when-long-beach-truly-iowa-sea}}. 
 
@@ -28,6 +31,7 @@ Apparently, a lot of people from Iowa visited and moved to Long Beach - so many 
 
 ![Blake Family at the Beach](https://github.com/user-attachments/assets/abb8645d-7590-4e20-9dfa-88af8eebdf39)
 
+### 1915 Iowa Census
 ![1915 Iowa Census - Thelma Blake](https://github.com/user-attachments/assets/b6baa4b0-c9d7-47e1-bf3b-6d749126d35d)
 
 1915 Iowa Census: Thelma was 15 years old and lived in Union township in Iowa. Her father was a farmer and made \$1800 a year. He had 2 years of high school education and no college. Their farm was worth \$14000. Her mother had 4 years of high school education and no college.
@@ -40,10 +44,12 @@ They had 4 calves, 1 steer 1 heifer, 6 cows kept for milk, 3 horses, 50 swine, a
 
 ![Teenage Thelma Blake holding a cat](https://github.com/user-attachments/assets/3729aea9-447e-4b98-a218-9d3b708283a9)
 
-
+### 1916 Iowa Recorder
 ![March 22, 1916 Iowa Recorder](https://github.com/user-attachments/assets/8e94cb12-1fef-4f68-b169-b177942d40d4)
 
-1916 Iowa Recorder: Thelma was in the school play *New Men and Old Acres* at the opera house. Her future husband Dale Van Eman was also in the play.
+Thelma was in the school play *New Men and Old Acres* at the opera house alongside her future husband [Dale Van Eman](Dale-Van-Eman).
+
+#### Education and Marriage (1920 - 1925)
 
 ![1920 Census Blake Household](https://github.com/user-attachments/assets/c72c421f-804d-45c5-bbf2-5b1d1fa50945)
 
@@ -66,6 +72,8 @@ They had 4 calves, 1 steer 1 heifer, 6 cows kept for milk, 3 horses, 50 swine, a
 ![1925 Iowa Census - Van Eman Household](https://github.com/user-attachments/assets/a4588c5a-7544-4709-9a61-0265f33a873a)
 
 1925 Iowa Census: Dale and Thelma lived in Butler, Iowa in a house they rented for \$25 a month. They both had a 4 year college education. Their enumerator was sloppy. Lots of crossed-out corrections (years of education, value of home).
+
+### Family Life (1925 - 1948)
 
 ![1927 Birth Certificate - Evelyn Jean Van Eman](https://github.com/user-attachments/assets/b427f75a-50fc-4edc-bde3-ed92eee652f4)
 
@@ -94,6 +102,8 @@ They had 4 calves, 1 steer 1 heifer, 6 cows kept for milk, 3 horses, 50 swine, a
 1942 Draft Registration: Thelma was listed as Dale's point of contact. They lived in Parkersburg, Iowa.
 
 ![1949 Anniversary Celebration - Dale and Thelma Van Eman](https://github.com/user-attachments/assets/d2a6e1ca-f339-4ef5-ac3e-d1373c297461)
+
+### Later Years (1949 - 1964)
 
 1949: Wedding Anniversary. Dale and Thelma had a large gathering that was covered in the local paper. Their married daughter, Evelyn Leach, attended. Their future daughter-in-law, Mildred Cuvelier, "had charge of the serving".
 
