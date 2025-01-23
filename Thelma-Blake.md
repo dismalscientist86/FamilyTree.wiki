@@ -9,7 +9,7 @@
 #### 1900 Census
 ![1900 Census - Blake Household](https://github.com/user-attachments/assets/86e1cb56-7dc3-489d-b6fc-2ce71f0e6d4e)
 
-Her parents, [George](George-Blake) and [Julia](Julia-Seim) were both born in the United States. But her maternal grandparents were born in Norway and her paternal grandfather was born in England. She was born on a farm in Union Township, in Floyd Iowa. Her father was a farmer, and rented the farm. Her parents had only been married a year when she was born.
+Thelma was an infant and lived on a farm in Union Township, Iowa with her parents, [George](George-Blake) and [Julia](Julia-Seim). Her parents were both born in the United States, but her maternal grandparents were born in Norway and her paternal grandfather was born in England. Her father was a farmer, and rented the farm. Her parents had only been married a year when she was born.
 
 ![Blake Family 1900s](https://github.com/user-attachments/assets/4e783583-fe3e-4f1f-a95e-0355a6678bed)
 
@@ -23,9 +23,9 @@ Thelma was 5 years old and lived in Lloyd, Iowa.
 #### 1910 Census
 ![1910 Census - Blake Household](https://github.com/user-attachments/assets/04f04526-5aaa-4155-864f-ddef32308061)
 
-Thelma and her family were in Long Beach during the 1910 Census. She was 10 years old. Her father's occupation was listed as "own income", which is a generic category for someone who is earning money, but not in a specified occupation. I think they may have been in Long Beach on vacation, since they were back in Iowa by the 1915 state census. 
+Thelma was 10 years old and her family were in Long Beach during the 1910 Census. Her father, [George](George-Blake) listed his occupation as "own income". I think they may have been in Long Beach on vacation, since they were back in Iowa by the 1915 state census. 
 
-Apparently, a lot of people from Iowa visited and moved to Long Beach - so many people moved between Iowa and Long Beach that Long Beach developed the nickname ``Iowa By the Sea''. \footnote{\url{https://lbpost.com/news/local-history/when-long-beach-truly-iowa-sea}}. 
+Apparently, a lot of people from Iowa visited and moved to Long Beach - so many people moved between Iowa and Long Beach that Long Beach developed the nickname [``Iowa By the Sea''](https://lbpost.com/news/local-history/when-long-beach-truly-iowa-sea). 
 
 ![Long Beach in 1910](https://github.com/user-attachments/assets/eaa3ccba-0e71-4911-acd1-4c8f9886a28f)
 
@@ -34,7 +34,7 @@ Apparently, a lot of people from Iowa visited and moved to Long Beach - so many 
 #### 1915 Iowa Census
 ![1915 Iowa Census - Thelma Blake](https://github.com/user-attachments/assets/b6baa4b0-c9d7-47e1-bf3b-6d749126d35d)
 
-1915 Iowa Census: Thelma was 15 years old and lived in Union township in Iowa. Her father was a farmer and made \$1800 a year. He had 2 years of high school education and no college. Their farm was worth \$14000. Her mother had 4 years of high school education and no college.
+Thelma was 15 years old and lived in Union township in Iowa. Her father, [George](George-Blake), was a farmer and made $1,800 a year. He had 2 years of high school education and no college. Their farm was worth $14,000. Her mother, [Julia](Julia-Seim), had 4 years of high school education and no college.
 
 ![1915 Blake Farm Livestock](https://github.com/user-attachments/assets/3f737279-0e99-479c-911e-f7c1263581fa)
 
@@ -53,7 +53,7 @@ Thelma was in the school play *New Men and Old Acres* at the opera house alongsi
 #### 1920 Census
 ![1920 Census Blake Household](https://github.com/user-attachments/assets/c72c421f-804d-45c5-bbf2-5b1d1fa50945)
 
-Her father worked as a farmer. Thelma was 19 and in school, still living in her parent’s household. They were still on a farm in Union Township, but now her father owned the farm. 
+Her father, [George](George-Blake), worked as a farmer. Thelma was 19 and in school, still living in her parent’s household. They were still on a farm in Union Township, but now her father owned the farm. 
 
 #### University of Iowa State Yearbooks:
 
@@ -71,24 +71,24 @@ Her father worked as a farmer. Thelma was 19 and in school, still living in her 
 #### 1924 Marriage License:
 ![1924 Marriage License - Dale Van Eman and Thelma Yolanda Blake](https://github.com/user-attachments/assets/be352c40-5816-4dd5-ab18-f18d8e7cd3b9)
 
- Dale married Thelma Yolanda Blake on June 18, 1924. He was an attorney at law. They married ``1 mile north of Greene, Iowa''
+ [Dale](Dale-Van-Eman) married Thelma Yolanda Blake on June 18, 1924. He was an attorney at law. They were married at the Blake farm  "1 mile north of Greene, Iowa"
 
 #### 1925 Iowa Census:
 ![1925 Iowa Census - Van Eman Household](https://github.com/user-attachments/assets/a4588c5a-7544-4709-9a61-0265f33a873a)
 
- Dale and Thelma lived in Butler, Iowa in a house they rented for \$25 a month. They both had a 4 year college education. Their enumerator was sloppy. Lots of crossed-out corrections (years of education, value of home).
+ [Dale](Dale-Van-Eman) and Thelma lived in Butler, Iowa in a house they rented for $25 a month. They both had a 4 year college education. Their enumerator was sloppy. Lots of crossed-out corrections (years of education, value of home).
 
 ### Family Life (1925 - 1948)
 
 #### 1927 Birth Certificate:
 ![1927 Birth Certificate - Evelyn Jean Van Eman](https://github.com/user-attachments/assets/b427f75a-50fc-4edc-bde3-ed92eee652f4)
 
- Their daughter, [Evelyn Jean Van Eman](Evelyn-Van-Eman), was born on December 9, 1927. Dale’s occupation is lawyer and Thelma’s occupation is housewife. They were living in Parkersburg, Iowa. 
+ Their daughter, [Evelyn Jean Van Eman](Evelyn-Van-Eman), was born on December 9, 1927. [Dale’s](Dale-Van-Eman) occupation is lawyer and Thelma’s occupation is housewife. They were living in Parkersburg, Iowa. 
 
 #### 1930 Census:
 ![1930 Census - Van Eman Household](https://github.com/user-attachments/assets/9507fa2b-550e-426a-ae9c-f378c58834a6)
 
- Dale, Thelma and Evelyn lived in Parkersburg, Iowa. They now owned their home, which was valued at \$7000. They had a radio. Dale was a Lawyer at a general practice. He was listed a veteran of the World War, though from the discharge records, it seems that he was still in training when the war ended.
+ [Dale](Dale-Van-Eman), Thelma and [Evelyn](Evelyn-Van-Eman) lived in Parkersburg, Iowa. They now owned their home, which was valued at $7,000. They had a radio. Dale was a Lawyer at a general practice. 
 
 #### 1931 Birth Certificate:
 ![1931 Birth Certificate - Bruce Blake Van Eman](https://github.com/user-attachments/assets/5d3a078d-be7f-4187-ad64-20b802ab4cfe)
