@@ -9,16 +9,19 @@
 
 ### 1920 Census
 - [Elliot Van Eman](Elliot-Van-Eman) was a barber in a barber shop
-
+- [Ernest Cuvelier](Ernest-Cuvelier) was an engineer in the oil fields
 
 ### 1930 Census
 - [Dale Van Eman](Dale-Van-Eman) was a lawyer in a general practice
+- [Ernest Cuvelier](Ernest-Cuvelier) was an laborer in the oil fields
 
 ### 1940 Census
 - [Dale Van Eman](Dale-Van-Eman) was an attorney in the law industry
+- [Ernest Cuvelier](Ernest-Cuvelier) was a custodian at a public school
 
 ### 1950 Census
 - [Dale Van Eman](Dale-Van-Eman) was lawyer in a private law firm
+- [Ernest Cuvelier](Ernest-Cuvelier) was an assistant manager at a general service station
 
 ### WWI Draft
 - [Dale Van Eman](Dale-Van-Eman) was a student and a barber
@@ -29,3 +32,5 @@
 ### Birth Certificates
 - In 1927 [Dale Van Eman](Dale-Van-Eman) was a lawyer
 - In 1931 [Dale Van Eman](Dale-Van-Eman) was a lawyer
+- In 1932 [Ernest Cuvelier](Ernest-Cuvelier) was a general laborer
+- In 1934 [Ernest Cuvelier](Ernest-Cuvelier) did county roadwork
