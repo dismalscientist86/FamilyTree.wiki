@@ -20,7 +20,7 @@ Ernest was 19 years old and lived in his father, [John’s](John-Cuvelier), hous
 ### Marriage and Early Career in Oklahoma
 #### 1911 Marriage License: 
 
-Ernest married [[Maude May Payne](Maude-Payne) on December 4, 1911. He lived in Lenapaugh Oklahoma and she lived in Durey, Oklahoma. Ernest was 21 and Maude was 18. 
+Ernest married [Maude May Payne](Maude-Payne) on December 4, 1911. He lived in Lenapaugh Oklahoma and she lived in Durey, Oklahoma. Ernest was 21 and Maude was 18. 
 
 His step-mother and wife have the same maiden name. Are they related?
 
