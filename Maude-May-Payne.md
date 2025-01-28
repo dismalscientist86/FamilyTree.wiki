@@ -1,3 +1,11 @@
+- **Born**: 
+- **Died**: 
+- **Parents**:
+- **Spouse**: 
+- **Children**: 
+- **Lived in**: 
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Mildred Cuvelier > Maude May Payne
+
 ![Marriage License - Ernest Cuvelier and Maude May Payne](https://github.com/user-attachments/assets/12eb931a-cfc6-41e4-ad2d-03c846d1955b)
 
 ![1920 Census - Cuvelier Family](https://github.com/user-attachments/assets/8c5898bb-791a-4dfc-b57e-aa8a0b3f7270)
