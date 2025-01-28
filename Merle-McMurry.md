@@ -1,3 +1,12 @@
+- **Born**: April 3, 1908
+- **Died**: February 9, 1985
+- **Parents**:[Burton McMurry](Burton-McMurry), [Mabel Rhodes](Mabel-Rhodes)
+- **Spouse**: [Harriette Davis](Harriette-Davis)
+- **Children**: [Robert nee John Havicon](John-W-Havicon), [Marlene McMurry](Marlene-McMurry), [Judith McMurry](Judith-McMurry)
+- **Lived in**: Butler, Pennsylvania; Escorse, Michigan; Fort Lauderdale, Florida
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > John M. Havicon > John W. Havicon > Merle McMurry
+
+
 #### 1908 Birth Certificate: 
 ![Birth Certificate - Merle McMurry](https://github.com/user-attachments/assets/c2ab41d1-9158-456d-8119-4755fbbfba5e)
 
