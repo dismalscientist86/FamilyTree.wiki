@@ -5,6 +5,7 @@
 - **Children**: [John W. Havicon](John-W-Havicon)
 - **Lived in**: [Swissvale, PA](Swissvale-PA), [Brentwood, PA](Brentwood-PA), [Pittsburgh, PA](Pittsburgh-PA)
 - **Occupation**: [Steelworker](Steelworker)
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > John M. Havicon > John W. Havicon > John H. Havicon (adoptive father) 
 
 ![1910_Census_Havicon](https://github.com/user-attachments/assets/4814c637-98ce-40e0-967a-a20009437efb)
 
