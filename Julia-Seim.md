@@ -1,3 +1,11 @@
+- **Born**: 
+- **Died**: 
+- **Parents**:
+- **Spouse**: 
+- **Children**: 
+- **Lived in**: 
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Bruce Van Eman > Thelma Blake > Julia Seim 
+
 ![1900 Census - Blake Household](https://github.com/user-attachments/assets/86e1cb56-7dc3-489d-b6fc-2ce71f0e6d4e)
 
 ![1910 Census - Blake Household](https://github.com/user-attachments/assets/04f04526-5aaa-4155-864f-ddef32308061)
