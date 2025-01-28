@@ -58,6 +58,10 @@ Ernest and [Maude’s](Maude-May-Payne) daughter [Mildred](Mildred-Cuvelier) was
 
 Ernest and [Maude’s](Maude-May-Payne) son, [Gordon](Gordon-Cuvelier) was born on May 6, 1934. They still lived in Dumont, Iowa. Ernest now did County roadwork. 
 
+#### 1935 Move to Aplington
+![Jan 24 1935 Mason City Globe-Gazette](https://github.com/user-attachments/assets/c8794e69-f51f-4769-9261-ab6b06cb5a8a)
+
+
 #### 1939 Marriage Record: 
 ![Marriage Record - Lynn Elliot and Ella Mae Cuvelier](https://github.com/user-attachments/assets/0c59ae96-e2bc-4077-bf13-0b14bfe2a253)
 
@@ -89,4 +93,5 @@ Ernest and [Maude](Maude-May-Payne) lived with their children, [Norma](Norma-Lea
  
 ![Ernest and Maude Cuvelier Gravestone - with Ernestine](https://github.com/user-attachments/assets/07722062-755f-4764-bed0-090818d49934)
 
-Obituary: "Services for Ernest M. Cuvelier, of Mrs.Kenneth Voogd father. Norman Kushto of South Bend, will be held Friday in the Presbyterian Church, Aplington, Iowa. Mr. Cuvelier died Wednesday in his home at Aplington. He and his widow, Maude, recently celebrated their 52nd wedding anniversary, Besides his widow and two daughters, he is survived by two other daughters, Mrs. Lynn Elliott of Aplingion and Mrs. Bruce Van Eman of Kalamazoo; two sons, John Cuvelier of Aplington and Gordon Cuvelier of Iowa Falls, Iowa: 16 grandchildren and five great-grandchildren."
+#### Obituary: 
+![Ernest Cuvelier Obituary](https://github.com/user-attachments/assets/0f359aea-41a1-471d-a7e5-98717e2b68c5)
