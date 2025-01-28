@@ -32,7 +32,7 @@ Generation 5 - Great-Great-Grandparents
 
 Generation 6 - Great-Great-Great-Grandparents
 - [Burton McMurry](Burton-McMurry)
-- [Mabel McMurry](Mabel-McMurry)
+- [Mabel Rhodes](Mabel-Rhodes)
 - [Robert Donaldson](Robert-Donaldson)
 - [Ada Neal](Ada-Neal)
 - [Charles Loehr](Charles-Loehr)
