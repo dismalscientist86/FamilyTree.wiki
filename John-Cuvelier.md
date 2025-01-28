@@ -1,3 +1,11 @@
+- **Born**: 
+- **Died**: 
+- **Parents**:
+- **Spouse**: 
+- **Children**: 
+- **Lived in**: 
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Mildred Cuvelier > Ernest Cuvelier > John Cuvelier
+
 ![1900 Census - Cuvelier Family](https://github.com/user-attachments/assets/cfa8a2d8-06eb-41ef-8091-92f085b399b7)
 
 
