@@ -12,6 +12,10 @@ Merle was 2 years old and lived with his parents Burton and Mabel and 3 siblings
 
 Merle was 11 years old. His family continued to live in Butler, Pennsylvania. In addition to his siblings, his grandfather, Andrew McMurry, had moved in with them. His father worked as a laborer at the Valvoline Oil Manufactures. His two older brothers, Carl and Lloyd, both delivered newspapers. 
 
+#### 1929 Birth
+![Birth Certificate - John W Havicon](https://github.com/user-attachments/assets/6e27d864-d6e4-43df-b694-3aa8840a9722)
+
+
 #### 1930 Census: 
 ![1930 Census - McMurry Household](https://github.com/user-attachments/assets/0b212bfb-d181-416a-8842-180a5d2fa018)
 
