@@ -1,3 +1,11 @@
+- **Born**: September 7, 1910
+- **Died**: June 18, 1938
+- **Parents**:[Robert Donaldson](Robert-Donaldson), [Ada Neal](Ada-Neal)
+- **Spouse**: None
+- **Children**: [Robert nee John Havicon](John-W-Havicon)
+- **Lived in**: Butler, Pennsylvania
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > John M. Havicon > John W. Havicon > Dorothy Donaldson
+
 #### 1920 Census
 ![1920 Census - Roberts Household](https://github.com/user-attachments/assets/84f27659-6b70-4ed6-9305-df86d1c9576e)
 
