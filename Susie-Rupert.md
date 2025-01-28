@@ -1,8 +1,10 @@
 - **Born**: July 4, 1878
 - **Died**: May 15, 1966
+- **Parents**:
 - **Spouse**: [Elliot Van Eman](Elliot-Van-Eman)
 - **Children**: [Dale Van Eman](Dale-Van-Eman), [Leone Van Eman](Leone-Van-Eman)
 - **Lived in**: Greene, Iowa; Butler, Iowa
+- **Relationship**: Miriam/Amy Sandler> Danielle Havicon > Carolyn Van Eman > Dale Van Eman > Susie Rupert 
 
 ![1900_Census_VanEman](https://github.com/user-attachments/assets/5e288c42-611f-47b5-b8f1-b1343b36d415)
 
