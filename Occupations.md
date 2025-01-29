@@ -7,7 +7,6 @@
 - [John Cuvelier](John-Cuvelier) was a farm laborer
 - [Ernest Cuvelier](Ernest-Cuvelier) was a farm laborer
 - [Burton McMurry](Burton-McMurry) was a laborer in an oil refinery
-- [John H Havicon](John-H-Havicon) was a laborer in the steelworks
 
 ### 1920 Census
 - [Elliot Van Eman](Elliot-Van-Eman) was a barber in a barber shop
