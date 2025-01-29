@@ -14,7 +14,7 @@ Bruce was born to [Dale Van Eman](Dale-Van-Eman) and [Thelma Blake](Thelma-Blake
 
 ![1940 Census - Van Eman Household](https://github.com/user-attachments/assets/909f2898-04c7-40f6-a15d-affd4f3eadd6)
 
-Bruce was 9 years old at the time of the 1940 Census and lived with his father [Dale](Dale-Van-Eman), mother [Thelma/(Thelma-Blake), and 12 year old sister [Evelyn](Evelyn-Van-Eman). His father was a lawyer.
+Bruce was 9 years old at the time of the 1940 Census and lived with his father [Dale](Dale-Van-Eman), mother [Thelma](Thelma-Blake), and 12 year old sister [Evelyn](Evelyn-Van-Eman). His father was a lawyer.
 
 ![Van Eman Family Photo - late 1930s/early 1940s](https://github.com/user-attachments/assets/2482d5c5-6aa4-42df-bb4b-83b9209f08a3)
 
