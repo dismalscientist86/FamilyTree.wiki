@@ -20,8 +20,10 @@ Bruce was 9 years old at the time of the 1940 Census and lived with his father [
 
 #### 1949 Anniversary Celebration
 ![1949 Anniversary Celebration - Dale and Thelma Van Eman](https://github.com/user-attachments/assets/d2a6e1ca-f339-4ef5-ac3e-d1373c297461)
+
 In 1949 Bruce's parents [Dale](Dale-Van-Eman) and [Thelma](Thelma-Blake) had their 25th wedding anniversary, where Bruce "took charge of the guest book". His future wife [Mildred Cuvelier](Mildred-Cuvelier) was also in attendance. 
 
 #### 1950 Census 
 ![1950 Census - Van Eman Household](https://github.com/user-attachments/assets/bc99c261-c0e8-4984-a119-8431fcf6acf0)
-In 1950 Bruce was 19 years old and was still enumerated in his parent's household. His occupation category was student. His father continued to work as a lawyer. 
+
+In 1950 Bruce was 19 years old and was still enumerated in his parent's household. His occupation category was student. His father, [Dale](Dale-Van-Eman) continued to work as a lawyer, and his mother, [Thelma](Thelma-Blake), was a housewife. 
