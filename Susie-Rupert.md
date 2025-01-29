@@ -13,3 +13,6 @@
 ![1920_Census_VanEman](https://github.com/user-attachments/assets/3a7b5bf8-9b08-4b53-ab07-da45ea75856b)
 
 ![1924 Marriage License - Dale Van Eman and Thelma Yolanda Blake](https://github.com/user-attachments/assets/be352c40-5816-4dd5-ab18-f18d8e7cd3b9)
+
+![Susie Van Eman Obituary](https://github.com/user-attachments/assets/588cb6cf-0928-4d79-b226-365d98a2df73)
+
