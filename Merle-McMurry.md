@@ -20,7 +20,7 @@ Merle was 2 years old and lived with his parents [Burton](Burton-McMurry) and [M
 #### 1920 Census: 
 ![1920 Census - McMurry Household](https://github.com/user-attachments/assets/11e53175-0892-4aa4-8799-c9474e7348d8)
 
-Merle was 11 years old. His family continued to live in Butler, Pennsylvania. In addition to his siblings, his grandfather, [Andrew McMurry](Andrew-McMurry), had moved in with them. His father, [Burton](Burton-McMurry) worked as a laborer at the Valvoline Oil Manufactures. His two older brothers, [Carl](Carl-McMurry) and [Lloyd](Lloyd-McMurry], both delivered newspapers. 
+Merle was 11 years old. His family continued to live in Butler, Pennsylvania. In addition to his siblings, his grandfather, [Andrew McMurry](Andrew-McMurry), had moved in with them. His father, [Burton](Burton-McMurry) worked as a laborer at the Valvoline Oil Manufactures. His two older brothers, [Carl](Carl-McMurry) and [Lloyd](Lloyd-McMurry), both delivered newspapers. 
 
 #### 1929 Birth
 ![Birth Certificate - John W Havicon](https://github.com/user-attachments/assets/6e27d864-d6e4-43df-b694-3aa8840a9722)
@@ -37,6 +37,7 @@ There were several steel manufactures in Butler, Pennsylvania, including [ARMCO 
 
 #### 1933 Marriage License: 
 ![Marriage License - Merle McMurry and Harriette Davis](https://github.com/user-attachments/assets/71092cf0-c34b-474c-b158-6a01ffcba2b7)
+
 Merle moved to Ecorse, Michigan and married [Harriette Davis](Harriette-Davis) on October 26, 1933. Harriette was also born in Pennsylvania.  His occupation was "labor". 
 
 #### 1940 Census: 
@@ -49,7 +50,7 @@ Merle and [Harriette](Harriette-Davis) lived in Ecorse, Michigan with their two 
 
 Merle was working for the Great Lakes Steel Corporation. He was married to [Harriet Eugenia McMurry](Harriette-McMurry). He was 5'8 3/4, weighed 167 pounds, had blue eyes and brown hair. 
 
-[Great Lakes Steel](https://abandonedonline.net/location/united-states-steel-great-lakes-works/) was a division of the National Steel Corporation. Some of the facilities still exist. `"As of 2024, Great Lakes Works offers steel finishing facilities primarily serving the automotive industry." There was a [strike in 1941](https://wayne.contentdm.oclc.org/digital/collection/vmc/id/13354) that Merle may have taken part in.
+[Great Lakes Steel](https://abandonedonline.net/location/united-states-steel-great-lakes-works/) was a division of the National Steel Corporation. Some of the facilities still exist. "As of 2024, Great Lakes Works offers steel finishing facilities primarily serving the automotive industry." There was a [strike in 1941](https://wayne.contentdm.oclc.org/digital/collection/vmc/id/13354) that Merle may have taken part in.
 
 ![Merle McMurry circa 1940](https://github.com/user-attachments/assets/ac343b71-9d37-437f-958a-9c7343a385de)
 
