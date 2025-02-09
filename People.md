@@ -24,7 +24,7 @@ Generation 5 - Great-Great-Grandparents
 - [John H. Havicon](John-H-Havicon)
 - [Eleanor Bishop](Eleanor-Bishop)
 - [Milton Loehr](Milton-Loehr)
-- [Mildren Heltman](Mildred-Heltman)
+- [Mildred Heltman](Mildred-Heltman)
 - [Dale Van Eman](Dale-Van-Eman)
 - [Thelma Blake](Thelma-Blake)
 - [Ernest Cuvelier](Ernest-Cuvelier)
