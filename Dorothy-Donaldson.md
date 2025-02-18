@@ -9,6 +9,8 @@
 #### 1920 Census
 ![1920 Census - Roberts Household](https://github.com/user-attachments/assets/84f27659-6b70-4ed6-9305-df86d1c9576e)
 
+In 1920 Dorothy lived with her mother, Ada, and her step-father Charles 
+
 #### 1929 Birth
 ![Birth Certificate - John W Havicon](https://github.com/user-attachments/assets/6e27d864-d6e4-43df-b694-3aa8840a9722)
 
