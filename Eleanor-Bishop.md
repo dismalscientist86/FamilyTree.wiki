@@ -1,5 +1,11 @@
-\large{\bfseries{Miriam/Amy Sandler > Danielle Havicon > John H. Havicon > John W. Havicon > Eleanor Bishop (adoptive mother)}
-\vspace{5mm}
+- **Born**: 
+- **Died**: 
+- **Parents**:
+- **Spouse**: [John H. Havicon](John-H-Havicon)
+- **Children**: [John W. Havicon](John-W-Havicon)
+- **Lived in**: 
+- **Relationship**: Miriam/Amy Sandler > Danielle Havicon > John H. Havicon > John W. Havicon > Eleanor Bishop (adoptive mother)
+
 
 Eleanor was born on October 5, 1912. I have not figured out for sure who her parents were. She was in the household of Fred and Myrtle Bishop in 1930. She could have been the child of Fred and his late wife Mary, who died when Eleanor was 4, but Mary was 50 when Eleanor was born. And Eleanor was not mentioned in her Social Security Death record, while Mary and Fred's adult son, Wallace, was. She could have been the daughter of Myrtle and her previous husband, who I haven't identified. In either case, I can't figure out why Eleanor wouldn't have been living with Fred and Myrtle in 1920. The first record I found was the 1930 Census.
 
