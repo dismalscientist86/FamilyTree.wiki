@@ -75,15 +75,15 @@
 ### Lived in New World prior to 1776
 
 #### East Anglia Puritans, 1629 - 1640
-### Harding Family
+##### Harding Family
 - Phoebe Harding - Born 1613 in Bridgewater, Plymouth Colony, British Colonial America
 
 #### The Cavaliers and their Servants from Southwest England to the Chesapeake 1641- 1675
 
 #### North Midlands English Quakers to the Delaware Valley, 1675 - 1725
-### Webb Family
+##### Webb Family
 - Mary Webb - Born 1726 in Exeter Township, Berks, Pennsylvania, British Colonial America
-### Boon Family
+##### Boon Family
 
 
 #### The "Scots-Irish" to Backwoods America, 1717 - 1775
