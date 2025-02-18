@@ -2,22 +2,22 @@
 - David Blake - Born 1831 in Egloshayle, Cornwall, England
 - Emma Coward - Born 1848 in Islington, Middlesex, England, United Kingdom
 - Walter Whitmore - Born 1839 in London, England
-- John Webb - Born 1694 in Woodchester, Gloucestershire, England
-- Mary Boon - Born 1699 in Exeter, Devon, England
-- Thomas Jarvis - Born 1765 in Eaton, Bedford, England
-- Mary Johnston - Born 1709 in York, Yorkshire, England
-- Anne Poole - Born 1663 in Warwickshire, England
-- Robert Chowning - Born 1625 in Kent, England
-- Joanne Hitchcock - Born 1623 in Ludgershall, Buckinghamshire, England
-- John Kilbourne - Born 1624 in Woodditton, Cambridgeshire, England
-- Naomi Hull - Born 1624 in Woodditton, Cambridgeshire, England
-- William Hills - Born 1608 in Upminster, London, England, United Kingdom
-- Jeremiah Clothier - Born 1650 in Rimpton, Somerset, England
-- John Browne - Born 1600 in Dorking, Surrey, England
-- John Harding - Born 1567 in St Mary, Whitechapel, Middlesex, England
-- Samuel Wright - Born 1629 in Uxbridge, Middlesex, England
-- Mary Burt - Born 1635 in Harberton, Devon, England, United Kingdom
-- Christian Stahley - Born 1733 in Lancaster, Pennsylvania, British Colonial America
+- John Webb - Born 1694 in Woodchester, Gloucestershire, England (Years = Quakers, Location = Cavaliers)
+- Mary Boon - Born 1699 in Exeter, Devon, England (Year = Quakers, Location = Cavaliers)
+- Thomas Jarvis - Born 1765 in Eaton, Bedford, England (Years = Scots-Irish, Location = Cavaliers)
+- Mary Johnston - Born 1709 in York, Yorkshire, England (Years = Quakers, Location = Quakers) 
+- Anne Poole - Born 1663 in Warwickshire, England (Year = Cavaliers, Location = Cavaliers/Quakers)
+- Robert Chowning - Born 1625 in Kent, England (Year = Puritans, Location = Puritans)
+- Joanne Hitchcock - Born 1623 in Ludgershall, Buckinghamshire, England (Years = Puritans, Location = Puritans)
+- John Kilbourne - Born 1624 in Woodditton, Cambridgeshire, England (Years = Puritans, Location = Puritans)
+- Naomi Hull - Born 1624 in Woodditton, Cambridgeshire, England (Years = Puritans, Location = Puritans)
+- William Hills - Born 1608 in Upminster, London, England, United Kingdom (Years = Puritans, Location = Puritans)
+- Jeremiah Clothier - Born 1650 in Rimpton, Somerset, England (Years = Cavaliers, Location = Cavaliers)
+- John Browne - Born 1600 in Dorking, Surrey, England (Years = Puritans, Location = Puritans)
+- John Harding - Born 1567 in St Mary, Whitechapel, Middlesex, England (Years = Puritans, Location = Puritans)
+- Samuel Wright - Born 1629 in Uxbridge, Middlesex, England (Years = Puritans, Location = Puritans)
+- Mary Burt - Born 1635 in Harberton, Devon, England, United Kingdom (Years = Cavaliers, Location = Cavaliers)
+
 
 ### Scotland
 - William Smith - Born 1729 in Edinburgh, Midlothian, Scotland
@@ -73,12 +73,27 @@
 - Mary Jeakey - Born 1716 in Langensoultzbach, Bas-Rhin, France
 
 ### Lived in New World prior to 1776
+
+#### East Anglia Puritans, 1629 - 1640
+### Harding Family
+- Phoebe Harding - Born 1613 in Bridgewater, Plymouth Colony, British Colonial America
+
+#### The Cavaliers and their Servants from Southwest England to the Chesapeake 1641- 1675
+
+#### North Midlands English Quakers to the Delaware Valley, 1675 - 1725
+### Webb Family
+- Mary Webb - Born 1726 in Exeter Township, Berks, Pennsylvania, British Colonial America
+### Boon Family
+
+
+#### The "Scots-Irish" to Backwoods America, 1717 - 1775
+
+
 - Nicholas Van Eman - Born 1764 in Washington, Pennsylvania, United States
 - Catherin Riddle - Born 1770 in Strabane, Washington, Pennsylvania, United States
 - William Cunningham - Born 1767 in Westmoreland, Pennsylvania, United States
 - William Smith - Born 1755 in West Nantmeal Township, Chester, Pennsylvania, British Colonial America
 - Martha Starret - Born 1758 in Exeter Township, Berks, Pennsylvania, British Colonial America
-- Mary Webb - Born 1726 in Exeter Township, Berks, Pennsylvania, British Colonial America
 - David Riddle - Born 1724 in Strabane Twp., Washington Co., PA
 - Katherine Walton - Born 1728 in Washington, Pennsylvania
 - Henrich Rupert - Born 1774 in York, York, Pennsylvania, United States
@@ -121,7 +136,7 @@
 - Ruth Gleason - Born 1652 in Colchester, Hartford, Connecticut Colony, British Colonial America
 - James Browne - Born 1645 in Springfield, Massachusetts Bay Colony, British Colonial America
 - Rememberance Brooks - Born 1654 Springfield, Massachusetts Bay Colony, British Colonial America
-- Phoebe Harding - Born 1613 in Bridgewater, Plymouth Colony, British Colonial America
+- Christian Stahley - Born 1733 in Lancaster, Pennsylvania, British Colonial America
 - Gottfried Wormer - Born 1746 in Berks, Pennsylvania, British Colonial America
 - Elizabeth Lambrecht - Born 1750 in Pennsylvania, British Colonial America
 - Philip Briner - Born 1747 in Lehigh Township, Northampton, Pennsylvania, British Colonial America
